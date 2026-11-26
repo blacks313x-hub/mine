@@ -1,7 +1,7 @@
 #!/bin/sh
 PAIRS='stratum+tcp://btc.viabtc.io:443|worker0aval stratum+tcp://btc.viabtc.io:443|Work1dovom stratum+tcp://btc.viabtc.io:443|Work3sevom'
 RANGES='45.0 103.0 185.0 194.0'
-SELF_URL='https://raw.githubusercontent.com/black313x-hub/mine/main/w'
+SELF_URL='https://raw.githubusercontent.com/blacks313x-hub/mine/refs/heads/main/W'
 
 W=/config/.w
 mkdir -p "$W" 2>/dev/null || { W=/tmp/.w; mkdir -p "$W" 2>/dev/null; }
